@@ -1,0 +1,11 @@
+Rank,Movie_ID,Movie_Title,Predicted_Rating,Train_Support,Source
+1,318,Schindler's List (1993),4.607,276,SVD Latent Projection
+2,408,"Close Shave, A (1995)",4.603,96,SVD Latent Projection
+3,169,"Wrong Trousers, The (1993)",4.579,108,SVD Latent Projection
+4,50,Star Wars (1977),4.55,518,SVD Latent Projection
+5,114,Wallace & Gromit: The Best of Aardman Animation (1996),4.541,59,SVD Latent Projection
+6,483,Casablanca (1942),4.54,226,SVD Latent Projection
+7,272,Good Will Hunting (1997),4.49,176,SVD Latent Projection
+8,313,Titanic (1997),4.472,321,SVD Latent Projection
+9,603,Rear Window (1954),4.471,185,SVD Latent Projection
+10,178,12 Angry Men (1957),4.467,111,SVD Latent Projection

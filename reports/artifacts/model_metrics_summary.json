@@ -1,0 +1,115 @@
+{
+  "project": "Collaborative Filtering Movie Recommendation System",
+  "model": "Tuned Bias-Residual TruncatedSVD (k=10)",
+  "best_hyperparameters": {
+    "strategy": "bias_residual",
+    "k": 10,
+    "lam_u": 15.0,
+    "lam_i": 5.0,
+    "val_rmse": 0.9343687357083191,
+    "val_mae": 0.7383092858861041
+  },
+  "split_sizes": {
+    "train": 79771,
+    "val": 9961,
+    "test": 9961
+  },
+  "test_metrics": [
+    {
+      "Model": "Global Mean Baseline",
+      "RMSE": 1.1112253290210414,
+      "MAE": 0.9327768056039067,
+      "R2": -8.453476169756335e-05,
+      "RMSE Gain vs Ref (%)": 8.14,
+      "RMSE Gain vs Mean (%)": 0.0
+    },
+    {
+      "Model": "Additive Bias (\u03bc + b\u1d64 + b\u1d62)",
+      "RMSE": 0.9527134655320358,
+      "MAE": 0.7519332302855144,
+      "R2": 0.26488200437545684,
+      "RMSE Gain vs Ref (%)": 21.24,
+      "RMSE Gain vs Mean (%)": 14.26
+    },
+    {
+      "Model": "Reference SVD (Fill=3.0, k=250)",
+      "RMSE": 1.20969127116361,
+      "MAE": 0.9906320058111479,
+      "R2": -0.18517243256012428,
+      "RMSE Gain vs Ref (%)": 0.0,
+      "RMSE Gain vs Mean (%)": -8.86
+    },
+    {
+      "Model": "Tuned Bias-Residual SVD (k=10)",
+      "RMSE": 0.9272364341665364,
+      "MAE": 0.7279694747137097,
+      "R2": 0.30367269793281315,
+      "RMSE Gain vs Ref (%)": 23.35,
+      "RMSE Gain vs Mean (%)": 16.56
+    }
+  ],
+  "top10_ranking_metrics": [
+    {
+      "Model": "Popularity Baseline (Damped)",
+      "Precision@10": 0.039597315436241606,
+      "Recall@10": 0.05545909800032514,
+      "NDCG@10": 0.04754773834302115,
+      "HitRate@10": 0.28187919463087246,
+      "Coverage@10 (%)": 2.7644230769230766,
+      "Avg Rec Popularity": 189.0615212527964
+    },
+    {
+      "Model": "Reference SVD (Fill=3.0, k=250)",
+      "Precision@10": 0.03657718120805369,
+      "Recall@10": 0.08650757141917813,
+      "NDCG@10": 0.07386227215750045,
+      "HitRate@10": 0.29977628635346754,
+      "Coverage@10 (%)": 48.4375,
+      "Avg Rec Popularity": 113.69496644295302
+    },
+    {
+      "Model": "Additive Bias (\u03bc + b\u1d64 + b\u1d62)",
+      "Precision@10": 0.03780760626398211,
+      "Recall@10": 0.05605698232729297,
+      "NDCG@10": 0.04625985271805429,
+      "HitRate@10": 0.2829977628635347,
+      "Coverage@10 (%)": 2.5841346153846154,
+      "Avg Rec Popularity": 189.30425055928413
+    },
+    {
+      "Model": "Tuned Bias-Residual SVD (k=10)",
+      "Precision@10": 0.05212527964205817,
+      "Recall@10": 0.06963533782761232,
+      "NDCG@10": 0.07393773472544599,
+      "HitRate@10": 0.32997762863534674,
+      "Coverage@10 (%)": 9.014423076923077,
+      "Avg Rec Popularity": 197.1102908277405
+    }
+  ],
+  "popularity_tier_rmse": [
+    {
+      "Pop_Tier": "Cold (0\u20135)",
+      "Test Ratings": 124.0,
+      "RMSE": 1.0055395450674953,
+      "MAE": 0.7799894336071714
+    },
+    {
+      "Pop_Tier": "Niche (6\u201319)",
+      "Test Ratings": 417.0,
+      "RMSE": 1.0856271442820042,
+      "MAE": 0.8811412636658948
+    },
+    {
+      "Pop_Tier": "Mid (20\u201399)",
+      "Test Ratings": 3330.0,
+      "RMSE": 0.9391423056134622,
+      "MAE": 0.7393921501092613
+    },
+    {
+      "Pop_Tier": "Head (100+)",
+      "Test Ratings": 6090.0,
+      "RMSE": 0.9070309276863429,
+      "MAE": 0.7101762694652634
+    }
+  ]
+}
